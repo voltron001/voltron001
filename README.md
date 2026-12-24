@@ -2,7 +2,7 @@
 - 👀 I’m interested in: chess, music, AI, LLM's, Generative AI, and Quantum Computing, Cybersecurity
 - 🌱 I’m currently learning: Working more in depth with AI and how it can be incorporated into a corporation
 - 💞️ I’m looking to collaborate on enhancing my code to create awesome applications and work with AI
-- 📫 How to reach me: cybertimestoday@gmail.com
+- 📫 How to reach me: contact me via my websites
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I can speak 3 different languages fluently! 
 
