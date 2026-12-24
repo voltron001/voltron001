@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @voltron001
+- 👋 Hi, I’m Alex Arda Akyuz, M.S. AKA @voltron001
 - 👀 I’m interested in: chess, music, AI, LLM's, Generative AI, and Quantum Computing, Cybersecurity
 - 🌱 I’m currently learning: Working more in depth with AI and how it can be incorporated into a corporation
 - 💞️ I’m looking to collaborate on enhancing my code to create awesome applications and work with AI
